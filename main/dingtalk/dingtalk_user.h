@@ -7,15 +7,15 @@
 
 // 登录状态枚举
 enum class DingtalkLoginState {
-    Idle,           // 空闲
-    RequestingQr,   // 正在请求二维码
-    ShowingQr,      // 显示二维码，等待扫码
-    Polling,        // 轮询登录状态
-    FetchingUser,   // 正在获取用户信息
-    Success,        // 登录成功
-    Expired,        // 二维码过期
-    Timeout,        // 登录超时
-    Failed,         // 登录失败
+    kIdle,           // 空闲
+    kRequestingQr,   // 正在请求二维码
+    kShowingQr,      // 显示二维码，等待扫码
+    kPolling,        // 轮询登录状态
+    kFetchingUser,   // 正在获取用户信息
+    kSuccess,        // 登录成功
+    kExpired,        // 二维码过期
+    kTimeout,        // 登录超时
+    kFailed,         // 登录失败
 };
 
 // 用户信息结构
